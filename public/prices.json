@@ -1,0 +1,4 @@
+{"generatedAt":null,"placeholder":true,"stations":[
+{"key":"leclerc-bois-darcy","name":"E.Leclerc","city":"Bois-d'Arcy","configured":true,"unresolved":true,"prices":null},
+{"key":"superu-fontenay","name":"Super U","city":"Fontenay-le-Fleury","configured":true,"unresolved":true,"prices":null},
+{"key":"total-epi-dor","name":"TotalEnergies Access – Relais Épi d'Or","city":"","configured":true,"unresolved":true,"prices":null}]}
