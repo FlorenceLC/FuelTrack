@@ -1,0 +1,6 @@
+{"_aide":"Renseignez 'id' (identifiant officiel du flux) pour chaque station. Trouvez-le dans l'onglet Stations de l'app ou dans les logs du workflow. 'addr' (optionnel) = mot de l'adresse pour une identification automatique si un seul candidat correspond dans le code postal.",
+"anchors":[{"lat":48.8045,"lon":2.0270}],"radiusKm":12,
+"stations":[
+{"key":"leclerc-bois-darcy","name":"E.Leclerc","city":"Bois-d'Arcy","cp":"78390","id":null,"addr":null},
+{"key":"superu-fontenay","name":"Super U","city":"Fontenay-le-Fleury","cp":"78330","id":null,"addr":null},
+{"key":"total-epi-dor","name":"TotalEnergies Access – Relais Épi d'Or","city":"","cp":null,"id":null,"addr":null}]}
