@@ -108,4 +108,5 @@ document.addEventListener('change', e => {
 addEventListener('online', render); addEventListener('offline', render);
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); inst = e; });
 if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register(B + 'service-worker.js'));
-render(); load();
+try { render(); } catch (e) { document.getElementById('app').innerHTML = '<pre style="padding:16px;color:#b91c1c">Erreur : ' + esc(e.message) + '</pre>'; }
+load();
