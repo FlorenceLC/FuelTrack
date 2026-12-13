@@ -25,11 +25,12 @@ async function main() {
   const near = [];
   for (const p of pdvs) {
     const lat = +p.latitude / 1e5, lon = +p.longitude / 1e5;
-    if (!cfg.anchors.some(a => dist(a.lat, a.lon, lat, lon) <= cfg.radiusKm)) continue;
+    const cp = String(p.cp).padStart(5, '0');
+    if (!(cfg.departments || []).some(d => cp.startsWith(d)) && !cfg.anchors.some(a => dist(a.lat, a.lon, lat, lon) <= cfg.radiusKm)) continue;
     const prices = {};
     for (const x of p.prix || []) { const k = FUELS[x.nom]; const v = parseFloat(x.valeur); if (k && v > 0) prices[k] = { v, maj: x.maj }; }
     if (!Object.keys(prices).length) continue;
-    near.push({ id: String(p.id), address: p.adresse || '', city: p.ville || '', cp: String(p.cp), lat, lon, prices });
+    near.push({ id: String(p.id), address: p.adresse || '', city: p.ville || '', cp, lat, lon, prices });
   }
   const byId = Object.fromEntries(near.map(s => [s.id, s]));
   const stations = [], used = new Set();
