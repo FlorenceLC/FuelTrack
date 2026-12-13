@@ -3,4 +3,8 @@
 <meta name="theme-color" content="#0a1f4d"><title>FuelTrack</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icons/favicon.png"><link rel="apple-touch-icon" href="./icons/icon-192.png">
-</head><body><div id="app"></div><script type="module" src="/src/main.js"></script></body></html>
+</head><body><div id="app"><p id="boot" style="font:16px system-ui;padding:24px">Chargement de FuelTrack…</p></div>
+<script>(function(){function f(m){var a=document.getElementById('app');if(a&&document.getElementById('boot'))a.innerHTML='<pre style="white-space:pre-wrap;padding:16px;font:13px monospace;color:#b91c1c">Erreur FuelTrack : '+m+'\nPage : '+location.href+'</pre>'}
+addEventListener('error',function(e){f((e.message||'chargement d\'un fichier impossible')+(e.filename?' ('+e.filename+')':''))},true);
+addEventListener('unhandledrejection',function(e){f(String(e.reason))});
+setTimeout(function(){f('le script principal ne s\'est pas exécuté')},4000)})()</script><script type="module" src="/src/main.js"></script></body></html>
